@@ -1,10 +1,7 @@
-- 👋 Hi, I’m @j0a0castr0
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+Hi, I'm João, a Tech Lead in Porto.
 
-<!---
-j0a0castr0/j0a0castr0 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I like modelling domains: DDD, event sourcing, CQRS, test-first and create impactful software. Lately I've been working on how teams build software with AI agents: specs first, agents second.
+
+- [real-calendar](https://github.com/j0a0castr0/real-calendar): event-sourced backend (PHP/Symfony, AWS) for booking house visits around an agent's real availability
+- [rl-frontend](https://github.com/j0a0castr0/rl-frontend): its React/TypeScript frontend
+
